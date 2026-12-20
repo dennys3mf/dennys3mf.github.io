@@ -309,7 +309,7 @@ export const translations: Record<Language, TranslationContent> = {
       dataPersistence: "Data Persistence & Schemas",
       performanceAndSecurity: "Performance & Security",
       resultsAndLearnings: "Results & Learnings",
-      measuredResults: "Verified Impact",
+      measuredResults: "Results",
       verifiableFeatures: "Verifiable Capabilities",
       keyLearnings: "Key Learnings",
       nextSteps: "Next Steps",
@@ -326,11 +326,11 @@ export const translations: Record<Language, TranslationContent> = {
       lead:
         "I'm a Full Stack Developer based in Peru. I build software that solves tangible problems for businesses and everyday users.",
       bioP1:
-        "My journey in technology started with a passion for building tools that streamline everyday work. I earned my Professional Technical Degree in Software Design and Development from TECSUP (graduated in 2024), where I built rigorous foundations in software engineering, algorithms, database architectures, and distributed systems.",
+        "My journey in technology started with a passion for building tools that streamline everyday work. I completed the Software Design and Development technical program at TECSUP in July 2024 (professional technical degree in process), where I built my foundations in software engineering and databases.",
       bioP2:
         "Alongside software, my background includes academic studies in Accounting and Finance at Universidad Continental. This dual foundation gives me a unique advantage: I don't just write code; I understand cash flows, fiscal compliance (such as SUNAT regulations), unit economics, and operational efficiency.",
       bioP3:
-        "Today, I build web and mobile applications using React, Next.js, TypeScript, and Python. Whether developing consumer SaaS platforms like AhorraTiempo or enterprise compliance and business engines, my goal is always the same: make complex processes feel simple, reliable, and human.",
+        "Today, I build web and mobile applications using React, TypeScript, Node.js and Python. Whether it's a platform like AhorraTiempo or a POS for a small business, my goal is always the same: make complex processes feel simple, reliable, and human.",
       educationTitle: "Education & Formal Background",
       philosophyTitle: "Working Philosophy",
       philosophyQuote: "Good software starts with understanding people.",
@@ -584,7 +584,7 @@ export const translations: Record<Language, TranslationContent> = {
       dataPersistence: "Persistencia de Datos & Esquemas",
       performanceAndSecurity: "Rendimiento & Seguridad",
       resultsAndLearnings: "Resultados & Aprendizajes",
-      measuredResults: "Impacto Verificado",
+      measuredResults: "Resultados",
       verifiableFeatures: "Capacidades Demostrables",
       keyLearnings: "Aprendizajes Clave",
       nextSteps: "Siguientes Pasos",
@@ -601,11 +601,11 @@ export const translations: Record<Language, TranslationContent> = {
       lead:
         "Soy un Desarrollador Full Stack basado en Perú. Construyo software que resuelve problemas concretos para empresas y usuarios.",
       bioP1:
-        "Mi trayectoria en tecnología nació de la pasión por crear herramientas que simplifiquen el trabajo cotidiano. Obtuve mi Título Profesional Técnico en Diseño y Desarrollo de Software en TECSUP (graduado en 2024), donde desarrollé bases rigurosas en ingeniería de software, algoritmos, arquitectura de bases de datos y sistemas distribuidos.",
+        "Mi trayectoria en tecnología nació de la pasión por crear herramientas que simplifiquen el trabajo cotidiano. Culminé el programa técnico de Diseño y Desarrollo de Software en TECSUP en julio de 2024 (título profesional técnico en trámite), donde desarrollé mis bases en ingeniería de software y bases de datos.",
       bioP2:
         "Complementariamente, cuento con formación universitaria en Contabilidad y Finanzas por la Universidad Continental. Esta combinación me permite entender no solo el código, sino los flujos financieros, la normativa fiscal (SUNAT), la economía unitaria y la eficiencia operativa de los negocios.",
       bioP3:
-        "Actualmente desarrollo aplicaciones web y móviles utilizando React, Next.js, TypeScript y Python. Ya sea creando plataformas SaaS como AhorraTiempo o motores corporativos y de cumplimiento, mi objetivo es constante: lograr que los procesos complejos se sientan simples, confiables y humanos.",
+        "Actualmente desarrollo aplicaciones web y móviles con React, TypeScript, Node.js y Python. Ya sea una plataforma como AhorraTiempo o un sistema POS para un pequeño negocio, mi objetivo es constante: lograr que los procesos complejos se sientan simples, confiables y humanos.",
       educationTitle: "Educación & Formación Formal",
       philosophyTitle: "Filosofía de Trabajo",
       philosophyQuote: "El buen software comienza entendiendo a las personas.",

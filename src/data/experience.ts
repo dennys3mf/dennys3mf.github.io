@@ -36,132 +36,103 @@ export interface ExperienceData {
 
 export const EXPERIENCE_DATA: ExperienceData = {
   summary: {
-    en: "Full Stack Developer based in Peru, specialized in building reliable web applications, mobile platforms, and business tools. Combines engineering depth in React, TypeScript, and Python with product thinking and a background in software design and accounting.",
-    es: "Desarrollador Full Stack basado en Perú, especializado en construir aplicaciones web confiables, plataformas móviles y herramientas de negocio. Combina solidez técnica en React, TypeScript y Python con visión de producto y formación en desarrollo de software y contabilidad.",
+    en: "Full Stack Developer based in Arequipa, Peru, working freelance since 2022 and using React since 2023, with TypeScript, Node.js, Python and Django. I have built POS, inventory, sales and after-sales tracking systems, and I designed and launched AhorraTiempo, a public-services platform with a hybrid RAG assistant.",
+    es: "Desarrollador Full Stack de Arequipa, Perú, con experiencia freelance desde 2022 y usando React desde 2023, junto con TypeScript, Node.js, Python y Django. He desarrollado sistemas POS, inventarios, ventas y seguimiento posventa, y diseñé y puse en producción AhorraTiempo, una plataforma de servicios públicos con un asistente RAG híbrido.",
   },
   cvUrl: "/documents/CV-Dennys-Gabriel-Marquez-Flores.pdf",
   skillGroups: [
     {
-      category: { en: "Frontend Engineering", es: "Ingeniería Frontend" },
-      skills: [
-        "React (18 / 19)",
-        "Next.js (App Router)",
-        "TypeScript",
-        "JavaScript (ESNext)",
-        "Tailwind CSS",
-        "Responsive & Fluid UI",
-        "Web Performance & Core Web Vitals",
-        "WCAG Accessibility",
-      ],
+      category: { en: "Frontend", es: "Frontend" },
+      skills: ["React", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Vite", "Tailwind CSS"],
     },
     {
-      category: { en: "Backend & Systems", es: "Backend & Sistemas" },
-      skills: [
-        "Python 3",
-        "Node.js",
-        "Django & Django REST",
-        "RESTful API Design",
-        "SOAP Web Services",
-        "Microservices Architecture",
-        "Authentication & RBAC",
-      ],
+      category: { en: "Backend & APIs", es: "Backend y APIs" },
+      skills: ["Node.js", "Express", "Python", "Django", "Flask", "REST APIs", "SQL"],
     },
     {
-      category: { en: "Data & Cloud Infrastructure", es: "Datos & Infraestructura Cloud" },
-      skills: [
-        "PostgreSQL",
-        "SQLite & Offline Storage",
-        "Firebase Firestore",
-        "Cloudflare Edge",
-        "Docker",
-        "Git & GitHub Workflows",
-      ],
+      category: { en: "Data & Cloud", es: "Datos y Cloud" },
+      skills: ["Cloudflare D1", "Cloudflare Workers", "Firebase Firestore", "Firebase Hosting", "Docker & Docker Compose", "Git & GitHub", "Postman"],
     },
     {
-      category: { en: "Mobile & Embedded Systems", es: "Móvil & Sistemas Embebidos" },
-      skills: [
-        "Flutter & Dart",
-        "Android Tablet Ergonomics",
-        "Offline-First Data Sync",
-        "C++ Embedded Firmware",
-        "Arduino Hardware & Sensors",
-      ],
+      category: { en: "AI", es: "IA" },
+      skills: ["Meta Llama", "Hybrid RAG", "Embeddings", "Vector search", "Cloudflare Workers AI", "Vectorize"],
     },
     {
-      category: { en: "Product & Business Mindset", es: "Producto & Criterio de Negocio" },
-      skills: [
-        "Product Thinking",
-        "User Experience (UX)",
-        "Accounting & Fiscal Logic (SUNAT)",
-        "Technical Documentation",
-        "Iterative Prototyping",
-      ],
+      category: { en: "Mobile", es: "Móvil" },
+      skills: ["Flutter", "Dart", "React Native"],
     },
   ],
   career: [
     {
-      period: {
-        en: "2024 — Present",
-        es: "2024 — Presente",
-      },
-      role: {
-        en: "Founder & Full Stack AI Engineer",
-        es: "Fundador & Ingeniero Full Stack con IA",
-      },
+      period: { en: "2025 — Present", es: "2025 — Presente" },
+      role: { en: "Founder & Full Stack Developer", es: "Fundador y Desarrollador Full Stack" },
       company: "AhorraTiempo (ahorratiempo.pe)",
-      location: {
-        en: "Peru (Remote)",
-        es: "Perú (Remoto)",
-      },
+      location: { en: "Peru (Remote)", es: "Perú (Remoto)" },
       summary: {
-        en: "Designed, engineered, and launched a consumer SaaS platform helping citizens navigate public administrative procedures with voice-assisted AI guidance and digital payments.",
-        es: "Diseño, desarrollo y puesta en producción de un SaaS ciudadano que guía a usuarios en trámites administrativos mediante asistencia de voz con IA y pagos digitales.",
+        en: "Designed, built and deployed a citizen guidance platform for public procedures in Peru.",
+        es: "Diseñé, desarrollé y desplegué una plataforma de orientación ciudadana sobre trámites públicos en Perú.",
       },
       highlights: {
         en: [
-          "Architected SSR Next.js 14 web app with TypeScript and Tailwind CSS.",
-          "Implemented real-time Voice AI assistant handling plain-Spanish inquiries.",
-          "Integrated Culqi payment gateway with idempotent webhooks and PostgreSQL.",
+          "Built the web app with React 18, TypeScript, Vite and Cloudflare Workers.",
+          "Implemented LOTA IA with Meta Llama 3.2 on Workers AI, using hybrid RAG retrieval with Cloudflare D1 (FTS5), Vectorize and embeddings.",
+          "Built a Node.js + Cheerio pipeline for a catalog of about 3,033 procedures from 41 Peruvian public institutions.",
+          "Integrated REST APIs, Server-Sent Events (SSE) and official-link validation.",
         ],
         es: [
-          "Arquitectura SSR en Next.js 14 con TypeScript y Tailwind CSS.",
-          "Implementación de asistente Voice AI con síntesis de voz en tiempo real.",
-          "Integración de pasarela Culqi con webhooks idempotentes y PostgreSQL.",
+          "Desarrollé la aplicación web con React 18, TypeScript, Vite y Cloudflare Workers.",
+          "Implementé LOTA IA con Meta Llama 3.2 y Workers AI, con recuperación RAG híbrida usando Cloudflare D1 (FTS5), Vectorize y embeddings.",
+          "Construí un pipeline en Node.js y Cheerio para un catálogo de aproximadamente 3.033 trámites de 41 entidades públicas peruanas.",
+          "Integré APIs REST, Server-Sent Events (SSE) y validación de enlaces oficiales.",
         ],
       },
-      technologies: ["React 18", "Next.js 14", "TypeScript", "Voice AI", "Culqi API", "PostgreSQL"],
+      technologies: ["React 18", "TypeScript", "Vite", "Cloudflare Workers", "Workers AI", "D1", "Vectorize", "Firebase", "Culqi"],
     },
     {
-      period: {
-        en: "2023 — 2024",
-        es: "2023 — 2024",
-      },
-      role: {
-        en: "Lead Full Stack & Systems Developer",
-        es: "Desarrollador Full Stack & Sistemas Líder",
-      },
-      company: "Independent Software Solutions",
-      location: {
-        en: "Peru",
-        es: "Perú",
-      },
+      period: { en: "2022 — Present", es: "2022 — Presente" },
+      role: { en: "Freelance Full Stack Developer", es: "Desarrollador Full Stack Freelance" },
+      company: "Independent",
+      location: { en: "Peru", es: "Perú" },
       summary: {
-        en: "Engineered production software systems including multi-tenant compliance cloud platforms, electronic billing services (SUNAT UBL 2.1), and municipal tablet applications.",
-        es: "Desarrollo de sistemas de software en producción, incluyendo plataformas cloud multi-tenant de cumplimiento, facturación electrónica SUNAT y aplicaciones móviles municipales.",
+        en: "Software for small businesses: POS, sales administration, inventory and mobile apps.",
+        es: "Software para pequeños negocios: POS, administración de ventas, inventarios y aplicaciones móviles.",
       },
       highlights: {
         en: [
-          "Built Django multi-tenant compliance system reducing legal audit preparation by 75%.",
-          "Automated electronic invoice generation and X.509 digital signing for SUNAT.",
-          "Created 100% offline-first Android tablet app for municipal field inspectors.",
+          "Built POS and sales administration apps with product registration, inventory control, sales tracking and receipt printing.",
+          "Built web apps and Flutter mobile apps for business management and after-sales tracking.",
+          "Collaborated on restaurant management software with inventory and kardex, using Docker and Docker Compose in development.",
+          "Worked with other developers on requirements, integration issues and delivery coordination.",
         ],
         es: [
-          "Desarrollo de sistema multi-tenant en Django reduciendo tiempos de auditoría en 75%.",
-          "Automatización de comprobantes electrónicos con firma digital X.509 para SUNAT.",
-          "Creación de aplicación Android Offline-First para fiscalizadores municipales.",
+          "Desarrollé aplicaciones POS y de administración de ventas con registro de productos, control de inventarios, seguimiento de ventas e impresión de comprobantes.",
+          "Construí aplicaciones web y móviles con Flutter para gestión empresarial y seguimiento posventa.",
+          "Colaboré en software de gestión para restaurantes con inventario y kardex; usé Docker y Docker Compose en desarrollo.",
+          "Trabajé con otros desarrolladores en requerimientos, problemas de integración y coordinación de entregas.",
         ],
       },
-      technologies: ["Python", "Django", "Flutter", "SQLite", "PostgreSQL", "XMLDSIG", "C++"],
+      technologies: ["React", "JavaScript", "Node.js", "Flutter", "Firebase", "Docker"],
+    },
+    {
+      period: { en: "Aug 2023 — Mar 2024", es: "Ago 2023 — Mar 2024" },
+      role: { en: "Software Development Intern", es: "Practicante de Desarrollo de Software" },
+      company: "SERVILEX Legal IT",
+      location: { en: "Peru", es: "Perú" },
+      summary: {
+        en: "Contributed to Controla.pe as part of a software development team.",
+        es: "Contribuí al desarrollo de Controla.pe dentro de un equipo de desarrollo de software.",
+      },
+      highlights: {
+        en: [
+          "Implemented React front-end features integrated with REST endpoints on a Django backend.",
+          "Collaborated on front-end and back-end tasks.",
+        ],
+        es: [
+          "Implementé funcionalidades frontend con React integradas con endpoints REST de un backend Django.",
+          "Colaboré en tareas de frontend y backend.",
+        ],
+      },
+      technologies: ["React", "Django", "REST APIs"],
     },
   ],
   education: [
@@ -171,8 +142,8 @@ export const EXPERIENCE_DATA: ExperienceData = {
         es: "2021 — 2024",
       },
       degree: {
-        en: "Professional Technical Degree in Software Design and Development",
-        es: "Título Profesional Técnico en Diseño y Desarrollo de Software",
+        en: "Technical Program in Software Design and Development",
+        es: "Programa Técnico de Diseño y Desarrollo de Software",
       },
       institution: "TECSUP",
       location: {
@@ -180,12 +151,12 @@ export const EXPERIENCE_DATA: ExperienceData = {
         es: "Perú",
       },
       status: {
-        en: "Graduated (2024)",
-        es: "Titulado / Graduado (2024)",
+        en: "Completed July 2024 · Degree in process · GPA 18/20, top third",
+        es: "Culminado en julio de 2024 · Título en trámite · Promedio 18/20, tercio superior",
       },
       description: {
-        en: "Comprehensive 3-year technical software engineering program covering data structures, object-oriented programming, modern web frameworks, database administration, cloud architecture, and embedded systems.",
-        es: "Carrera profesional de 3 años con formación rigurosa en estructuras de datos, programación orientada a objetos, frameworks web modernos, administración de bases de datos, arquitectura cloud y sistemas embebidos.",
+        en: "Technical program in software design and development.",
+        es: "Programa técnico en diseño y desarrollo de software.",
       },
     },
     {
@@ -219,7 +190,7 @@ export const EXPERIENCE_DATA: ExperienceData = {
     },
     {
       name: { en: "English", es: "Inglés" },
-      level: { en: "Professional Working Proficiency", es: "Competencia Profesional de Trabajo" },
+      level: { en: "Intermediate (B1), TECSUP-CONVERSA certificate", es: "Intermedio (B1), certificado TECSUP-CONVERSA" },
     },
   ],
 };

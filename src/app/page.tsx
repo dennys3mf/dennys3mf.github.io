@@ -25,8 +25,8 @@ const work = [
   {
     slug: "ahorratiempo",
     name: "AhorraTiempo",
-    es: "Plataforma para simplificar trámites y agendar citas en Perú, con asistencia por voz con IA y pagos digitales.",
-    en: "A platform that simplifies paperwork and appointment scheduling in Peru, with AI voice assistance and digital payments.",
+    es: "Plataforma de orientación sobre trámites públicos en Perú, con un asistente de IA (RAG) que responde a partir de un catálogo de unos 3.033 trámites oficiales.",
+    en: "A guidance platform for public procedures in Peru, with an AI assistant (RAG) that answers from a catalog of about 3,033 official procedures.",
   },
   {
     slug: "billing-engine",

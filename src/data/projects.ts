@@ -212,108 +212,88 @@ export const PROJECTS: Project[] = [
   {
     slug: "ahorratiempo",
     title: {
-      en: "AhorraTiempo — AI-Assisted Citizen Paperwork Platform with Voice Guidance & Payments",
-      es: "AhorraTiempo — Plataforma Ciudadana con Asistencia de Voz e IA y Pagos Digitales",
+      en: "AhorraTiempo — Public-Services Guidance Platform with an AI Assistant (RAG)",
+      es: "AhorraTiempo — Plataforma de Orientación Ciudadana con Asistente de IA (RAG)",
     },
     shortTitle: "ahorratiempo.pe",
     category: "saas-ai",
     categoryLabel: {
-      en: "AI SaaS & Citizen Tech",
-      es: "SaaS con IA & Tecnología Ciudadana",
+      en: "AI & Citizen Tech",
+      es: "IA & Tecnología Ciudadana",
     },
     summary: {
-      en: "A live consumer platform providing automated, voice-assisted guidance for complex Peruvian administrative procedures and appointment scheduling, backed by secure digital checkout.",
-      es: "Plataforma pública en producción comercial que automatiza trámites burocráticos y agendamiento de citas en Perú, integrando asistencia por voz con IA y pagos digitales.",
+      en: "A live platform that helps people in Peru find official information about public procedures, with LOTA IA, an assistant that answers from a catalog of about 3,033 procedures from 41 public institutions.",
+      es: "Plataforma en producción que ayuda a las personas en Perú a encontrar información oficial sobre trámites públicos, con LOTA IA, un asistente que responde a partir de un catálogo de aproximadamente 3.033 trámites de 41 entidades públicas.",
     },
     role: {
-      en: "Founder & Full Stack AI Engineer",
-      es: "Fundador & Ingeniero Full Stack con IA",
+      en: "Founder & Full Stack Developer",
+      es: "Fundador y Desarrollador Full Stack",
     },
-    year: 2024,
+    year: 2025,
     status: "live",
     featured: true,
     technologies: [
       "React 18",
-      "Next.js 14",
       "TypeScript",
-      "Tailwind CSS",
-      "Voice AI",
-      "Culqi Payments API",
-      "PostgreSQL",
-      "Cloudflare",
+      "Vite",
+      "Cloudflare Workers",
+      "Workers AI",
+      "Cloudflare D1",
+      "Vectorize",
+      "Firebase",
+      "Culqi",
     ],
     coverImage: "/images/projects/ahorratiempo-preview.webp",
     video: "/videos/ahorratiempo.mp4",
     liveUrl: "https://ahorratiempo.pe",
-    metrics: [
-      {
-        label: { en: "Service Status", es: "Estado de Servicio" },
-        value: "Active in Production",
-      },
-      {
-        label: { en: "Voice Streaming Latency", es: "Latencia de Voz" },
-        value: "< 450 ms",
-      },
-      {
-        label: { en: "Paperless Flow", es: "Flujo Digital" },
-        value: "100% Digital",
-      },
-      {
-        label: { en: "Checkout Completion", es: "Tasa de Cobro" },
-        value: "99.8%",
-      },
-    ],
+    metrics: [],
     problem: {
-      en: "Public entity procedures in Peru are notoriously confusing, dispersed across outdated portals, and require hours of manual queueing. Users needed a conversational, reliable guidance assistant capable of answering questions in natural Peruvian Spanish, verifying requirements, and collecting processing fees digitally without technical friction.",
-      es: "Los trámites gubernamentales en Perú son engorrosos, dispersos y demandan largas horas en colas físicas. Los ciudadanos requerían un asistente conversacional capaz de guiarlos en lenguaje natural, validar requisitos previos y gestionar pagos de aranceles de forma segura y sin fricción técnica.",
+      en: "Information about public procedures in Peru is spread across many official portals, which makes it hard for people to know where to start and which link is the official one.",
+      es: "La información sobre trámites públicos en Perú está dispersa en muchos portales oficiales, lo que dificulta saber por dónde empezar y cuál es el enlace oficial.",
     },
     goalsConstraints: {
-      en: "Primary goals: Deliver sub-second voice synthesis responses, achieve mobile-first compatibility on entry-level Android devices, and ensure payment webhooks are strictly idempotent to prevent duplicate billing over flaky mobile connections.",
-      es: "Objetivos clave: Entregar respuestas por voz sintetizada en menos de un segundo, garantizar compatibilidad fluida en teléfonos móviles de gama de entrada, y asegurar idempotencia estricta en webhooks de pago ante conexiones intermitentes.",
+      en: "Bring procedures from many public institutions into one searchable catalog, keep links pointing to official sources, and let people ask questions in plain Spanish.",
+      es: "Reunir trámites de muchas entidades públicas en un catálogo consultable, mantener los enlaces apuntando a fuentes oficiales y permitir hacer preguntas en lenguaje natural.",
     },
     approach: {
-      en: "I focused on human-centered ergonomics: simplifying complex state legislation into bite-sized conversational flows, combining Voice AI with visual confirmation cards, and designing a single-screen checkout process that builds immediate trust.",
-      es: "Abordé el producto desde la ergonomía humana: desglosando normativas legales complejas en flujos conversacionales claros, combinando IA de voz con tarjetas visuales de confirmación y un proceso de pago de un solo paso que transmite total confianza.",
+      en: "I designed, built and deployed the platform myself: a data pipeline to build the catalog, a web front end to browse it, and an assistant that retrieves relevant procedures before answering.",
+      es: "Diseñé, desarrollé y desplegué la plataforma: un pipeline de datos para construir el catálogo, un frontend web para consultarlo y un asistente que recupera los trámites relevantes antes de responder.",
     },
     solution: {
-      en: "Engineered an end-to-end Next.js application where citizens can search for their paperwork, speak directly to the voice assistant, receive auditable step-by-step instructions, and pay processing fees via Culqi tokenized payments in under 3 minutes.",
-      es: "Construcción de una aplicación web completa en Next.js donde los ciudadanos consultan su trámite, interactúan por voz o texto con el asistente de IA, reciben instrucciones auditables y pagan tasas oficiales mediante pasarela Culqi en menos de 3 minutos.",
+      en: "A React 18 + TypeScript + Vite web app on Cloudflare Workers. LOTA IA uses Meta Llama 3.2 on Workers AI with hybrid RAG retrieval (D1 full-text search + Vectorize embeddings). Online payments are handled with Culqi, and the platform also uses Firebase.",
+      es: "Aplicación web con React 18, TypeScript y Vite sobre Cloudflare Workers. LOTA IA usa Meta Llama 3.2 en Workers AI con recuperación RAG híbrida (búsqueda de texto completo en D1 + embeddings en Vectorize). Los pagos en línea se procesan con Culqi y la plataforma también usa Firebase.",
     },
     engineeringDecisions: {
       architecture: {
-        en: "Server-Side Rendered architecture with Next.js 14 and TypeScript, deployed behind Cloudflare Edge for global caching and sub-second Time to First Byte (TTFB).",
-        es: "Arquitectura Server-Side Rendered con Next.js 14 y TypeScript, desplegada detrás de Cloudflare Edge para caché perimetral y tiempo de respuesta inicial inferior a 250 ms.",
+        en: "Single-page front end built with React 18, TypeScript and Vite, served and backed by Cloudflare Workers.",
+        es: "Frontend de una sola página con React 18, TypeScript y Vite, servido y respaldado por Cloudflare Workers.",
       },
       apisAndState: {
-        en: "Custom audio streaming worker capturing audio buffers in small chunks and streaming synthesized audio responses to minimize perceived latency on mobile web browsers.",
-        es: "Worker personalizado de streaming de audio que captura fragmentos de audio en búferes ligeros para reproducir respuestas sintetizadas con latencia percibida mínima.",
+        en: "REST APIs and Server-Sent Events (SSE) to stream the assistant's answers.",
+        es: "APIs REST y Server-Sent Events (SSE) para transmitir las respuestas del asistente.",
       },
       dataPersistence: {
-        en: "PostgreSQL database with normalized schema for appointment schedules, payment records, and procedure requirement catalogs.",
-        es: "Base de datos PostgreSQL con esquema normalizado para citas, registros de transacciones y catálogo auditable de requisitos de trámites.",
+        en: "Procedure catalog stored in Cloudflare D1 with FTS5 full-text search, plus embeddings in Vectorize for semantic retrieval. The catalog is built by a Node.js + Cheerio extraction pipeline.",
+        es: "Catálogo de trámites en Cloudflare D1 con búsqueda de texto completo FTS5, más embeddings en Vectorize para la recuperación semántica. El catálogo se construye con un pipeline de extracción en Node.js y Cheerio.",
       },
       performanceAndSecurity: {
-        en: "Idempotent payment webhook consumers, cryptographic signature verification on payment callbacks, and strictly typed input schemas preventing injection.",
-        es: "Consumidores de webhooks con llaves de idempotencia, verificación de firma criptográfica en callbacks de Culqi y esquemas de validación fuertemente tipados.",
+        en: "Official links are validated so the assistant points people to the institution's own pages.",
+        es: "Los enlaces oficiales se validan para que el asistente dirija a las páginas de cada entidad.",
       },
     },
     resultsLearnings: {
-      measuredResults: {
-        en: "Reduced average procedure preparation and research time from several days of physical inquiries to under 3 minutes online.",
-        es: "Reducción del tiempo de investigación y preparación de trámites de varios días de consultas presenciales a menos de 3 minutos en línea.",
-      },
       verifiableFeatures: {
-        en: "Live in public production at ahorratiempo.pe with integrated Culqi electronic checkout, responsive mobile UI, and voice-assisted navigation.",
-        es: "Operativo en producción pública en ahorratiempo.pe con checkout electrónico Culqi, interfaz móvil adaptada y navegación guiada por voz.",
+        en: "Live at ahorratiempo.pe: browse procedures by institution and category, and ask LOTA IA questions about them.",
+        es: "En producción en ahorratiempo.pe: consulta de trámites por entidad y categoría, y preguntas a LOTA IA sobre ellos.",
       },
       learnings: {
-        en: "Handling audio input across mobile web browsers requires graceful fallbacks for restricted autoplay policies and microphone permissions.",
-        es: "El manejo de audio en navegadores móviles requiere mecanismos de respaldo ante políticas restrictivas de autoplay y permisos de micrófono.",
+        en: "Combining keyword search with embeddings gives the assistant better context than either method alone, especially for official procedure names.",
+        es: "Combinar búsqueda por palabras clave con embeddings da al asistente mejor contexto que cualquiera de los dos métodos por separado, sobre todo con nombres oficiales de trámites.",
       },
     },
     nextSteps: {
-      en: "Implementing automated WhatsApp appointment reminders and expanding integration with municipal procedure catalogs across regional districts.",
-      es: "Integración de recordatorios automatizados de citas vía WhatsApp y ampliación del catálogo hacia trámites de municipios regionales.",
+      en: "Keep expanding and updating the procedure catalog.",
+      es: "Seguir ampliando y actualizando el catálogo de trámites.",
     },
   },
   {
@@ -350,24 +330,7 @@ export const PROJECTS: Project[] = [
     ],
     coverImage: "/images/projects/fintech-sunat-preview.webp",
     repositoryUrl: "https://github.com/dennys3mf",
-    metrics: [
-      {
-        label: { en: "Successful Charges", es: "Cobros Exitosos" },
-        value: "99.8%",
-      },
-      {
-        label: { en: "Invoices Processed", es: "Facturas Emitidas" },
-        value: "2,846",
-      },
-      {
-        label: { en: "XML Signing Latency", es: "Tiempo de Firma" },
-        value: "682 ms",
-      },
-      {
-        label: { en: "SUNAT Rejections", es: "Rechazos SUNAT" },
-        value: "0.0%",
-      },
-    ],
+    metrics: [],
     problem: {
       en: "Integrating digital card payments with mandatory electronic invoicing in Peru requires navigating complex SUNAT XML specifications (UBL 2.1), digital certificate signing, and strict tax catalog codes. Businesses faced high third-party SaaS fees and frequent checkout drops due to disjointed billing steps.",
       es: "Integrar pagos digitales con facturación electrónica en Perú suele requerir costosos intermediarios y lidiar con la estricta estructura UBL 2.1 de SUNAT, firmas criptográficas y códigos tributarios específicos. Se necesitaba un motor desacoplado, rápido e independiente para procesar el cobro y la factura en una sola transacción.",
@@ -403,10 +366,6 @@ export const PROJECTS: Project[] = [
       },
     },
     resultsLearnings: {
-      measuredResults: {
-        en: "Processed 2,846 live fiscal invoices with a 0.0% SUNAT rejection rate and average signing turnaround of 682 ms.",
-        es: "2,846 comprobantes fiscales emitidos con 0.0% de rechazos en SUNAT y un promedio de firma de 682 ms.",
-      },
       verifiableFeatures: {
         en: "Complete workflow from customer credit card charge to verified PDF receipt and certified CDR tax proof in under 2 seconds.",
         es: "Flujo completo desde el débito en tarjeta hasta la generación del PDF y XML con CDR aprobado por SUNAT en menos de 2 segundos.",
@@ -456,24 +415,7 @@ export const PROJECTS: Project[] = [
     coverImage: "/images/projects/safety-helmet-preview.webp",
     video: "/videos/casco-inteligente.mp4",
     repositoryUrl: "https://github.com/dennys3mf/Proyecto-Casco-Seguridad-IoT",
-    metrics: [
-      {
-        label: { en: "Telemetry Rate", es: "Tasa de Muestreo" },
-        value: "10 Hz Live",
-      },
-      {
-        label: { en: "Emergency Dispatch", es: "Disparo de Alerta" },
-        value: "< 1.5 Seconds",
-      },
-      {
-        label: { en: "Impact Detection", es: "Detección Impacto" },
-        value: "3-Axis (X,Y,Z)",
-      },
-      {
-        label: { en: "Gas Monitoring", es: "Gases Tóxicos" },
-        value: "MQ-2 Continuous",
-      },
-    ],
+    metrics: [],
     problem: {
       en: "In subterranean mining and heavy construction, worker injuries from rockfalls or toxic gas leaks often go undetected until it is too late. Supervisors needed an automated telemetry system to receive instant emergency alerts with coordinates.",
       es: "En minería subterránea y construcción, los accidentes por caída de material o acumulación de gases peligrosos ocurren sin aviso inmediato. Los supervisores requerían un sistema que alerte al centro de control al instante con la ubicación exacta del operario.",
@@ -509,10 +451,6 @@ export const PROJECTS: Project[] = [
       },
     },
     resultsLearnings: {
-      measuredResults: {
-        en: "Demonstrated automated alert dispatch in under 1.5 seconds in live video testing.",
-        es: "Validado en video con disparo automatizado de alertas de emergencia en menos de 1.5 segundos.",
-      },
       verifiableFeatures: {
         en: "Live demonstration video showing serial console stream and instant database synchronization.",
         es: "Demostración en video con monitor serial en tiempo real y sincronización inmediata con la base de datos.",
@@ -561,24 +499,7 @@ export const PROJECTS: Project[] = [
     ],
     coverImage: "/images/projects/chansa-app-preview.webp",
     repositoryUrl: "https://github.com/dennys3mf",
-    metrics: [
-      {
-        label: { en: "Framerate", es: "Fluidez de Render" },
-        value: "60 FPS Native",
-      },
-      {
-        label: { en: "Chat Latency", es: "Latencia de Chat" },
-        value: "< 180 ms",
-      },
-      {
-        label: { en: "Codebase Reuse", es: "Reutilización Código" },
-        value: "95% iOS/Android",
-      },
-      {
-        label: { en: "Search Precision", es: "Radio de Búsqueda" },
-        value: "GPS Radius",
-      },
-    ],
+    metrics: [],
     problem: {
       en: "Informal trade services in Latin America suffer from low trust and lack of credential verification. Users needed an intuitive app to find verified nearby technicians with clear pricing and secure messaging.",
       es: "El sector de oficios y servicios técnicos en Latinoamérica opera con desconfianza. Se requería una aplicación moderna para encontrar técnicos verificados por cercanía GPS con cotizaciones transparentes.",
@@ -663,24 +584,7 @@ export const PROJECTS: Project[] = [
     coverImage: "/images/projects/fiscalizacion-joya-preview.webp",
     video: "/videos/app-fiscalizacion.mp4",
     repositoryUrl: "https://github.com/dennys3mf/App-Fiscalizacion-Joya",
-    metrics: [
-      {
-        label: { en: "Offline Operation", es: "Operación Offline" },
-        value: "100% Without Signal",
-      },
-      {
-        label: { en: "Paper Reduction", es: "Ahorro de Papel" },
-        value: "Zero Paper Used",
-      },
-      {
-        label: { en: "Processing Turnaround", es: "Tiempo de Trámite" },
-        value: "Same-Day Sync",
-      },
-      {
-        label: { en: "Record Loss", es: "Pérdida de Actas" },
-        value: "0% Missing Records",
-      },
-    ],
+    metrics: [],
     problem: {
       en: "Municipal inspectors in La Joya (Arequipa) recorded commercial and zoning audits on paper forms. Large rural areas lacked cellular internet. Paper records frequently suffered from illegibility, lost physical sheets, and took up to two weeks to be manually typed into the central municipal database.",
       es: "Los fiscalizadores de la Municipalidad de La Joya (Arequipa) levantaban actas en papel en zonas rurales sin señal celular. Las actas físicas sufrían de letra ilegible, deterioro por el polvo y tardaban hasta dos semanas en transcribirse manualmente a las computadoras del municipio.",
@@ -716,10 +620,6 @@ export const PROJECTS: Project[] = [
       },
     },
     resultsLearnings: {
-      measuredResults: {
-        en: "Collapsed municipal inspection processing turnaround from 14 days down to same-day Wi-Fi synchronization.",
-        es: "Reducción del tiempo de procesamiento municipal de 14 días a sincronización el mismo día.",
-      },
       verifiableFeatures: {
         en: "Live demonstration video showing tablet form filling, digital signature capture, and offline persistence.",
         es: "Demostración en video de llenado de actas en tablet, firma digital en pantalla y persistencia offline.",
