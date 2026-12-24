@@ -161,12 +161,12 @@ export const EXPERIENCE_DATA: ExperienceData = {
     },
     {
       period: {
-        en: "Prior Studies",
-        es: "Estudios Previos",
+        en: "In progress",
+        es: "En curso",
       },
       degree: {
-        en: "Studies in Accounting and Finance",
-        es: "Estudios en Contabilidad y Finanzas",
+        en: "Accounting and Finance",
+        es: "Contabilidad y Finanzas",
       },
       institution: "Universidad Continental",
       location: {
@@ -174,12 +174,12 @@ export const EXPERIENCE_DATA: ExperienceData = {
         es: "Perú",
       },
       status: {
-        en: "Academic Background",
-        es: "Formación Universitaria",
+        en: "Currently studying",
+        es: "Estudiando actualmente",
       },
       description: {
-        en: "Higher education in accounting principles, corporate finance, taxation frameworks, and business process modeling. Provides direct domain expertise for fintech and enterprise ERP systems.",
-        es: "Formación universitaria en principios contables, finanzas corporativas, normativas tributarias y modelado de procesos de negocio, aportando criterio para fintech y sistemas de gestión.",
+        en: "University studies in accounting and finance, currently in progress.",
+        es: "Estudios universitarios en contabilidad y finanzas, actualmente en curso.",
       },
     },
   ],

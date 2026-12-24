@@ -328,7 +328,7 @@ export const translations: Record<Language, TranslationContent> = {
       bioP1:
         "My journey in technology started with a passion for building tools that streamline everyday work. I completed the Software Design and Development technical program at TECSUP in July 2024 (professional technical degree in process), where I built my foundations in software engineering and databases.",
       bioP2:
-        "Alongside software, my background includes academic studies in Accounting and Finance at Universidad Continental. This dual foundation gives me a unique advantage: I don't just write code; I understand cash flows, fiscal compliance (such as SUNAT regulations), unit economics, and operational efficiency.",
+        "Alongside software, I'm currently studying Accounting and Finance at Universidad Continental, which helps me understand the business side of the systems I build, such as sales, inventory and cash flow.",
       bioP3:
         "Today, I build web and mobile applications using React, TypeScript, Node.js and Python. Whether it's a platform like AhorraTiempo or a POS for a small business, my goal is always the same: make complex processes feel simple, reliable, and human.",
       educationTitle: "Education & Formal Background",
@@ -603,7 +603,7 @@ export const translations: Record<Language, TranslationContent> = {
       bioP1:
         "Mi trayectoria en tecnología nació de la pasión por crear herramientas que simplifiquen el trabajo cotidiano. Culminé el programa técnico de Diseño y Desarrollo de Software en TECSUP en julio de 2024 (título profesional técnico en trámite), donde desarrollé mis bases en ingeniería de software y bases de datos.",
       bioP2:
-        "Complementariamente, cuento con formación universitaria en Contabilidad y Finanzas por la Universidad Continental. Esta combinación me permite entender no solo el código, sino los flujos financieros, la normativa fiscal (SUNAT), la economía unitaria y la eficiencia operativa de los negocios.",
+        "Además, actualmente estudio Contabilidad y Finanzas en la Universidad Continental, lo que me ayuda a entender el lado de negocio de los sistemas que construyo, como ventas, inventarios y flujo de caja.",
       bioP3:
         "Actualmente desarrollo aplicaciones web y móviles con React, TypeScript, Node.js y Python. Ya sea una plataforma como AhorraTiempo o un sistema POS para un pequeño negocio, mi objetivo es constante: lograr que los procesos complejos se sientan simples, confiables y humanos.",
       educationTitle: "Educación & Formación Formal",
