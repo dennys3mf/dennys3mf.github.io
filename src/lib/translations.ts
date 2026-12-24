@@ -395,7 +395,7 @@ export const translations: Record<Language, TranslationContent> = {
           deliverables: [
             "Custom API integrations and automated webhooks",
             "Scheduled data synchronization pipelines",
-            "Automated PDF, Excel, and fiscal invoice generation",
+            "Automated PDF, Excel, and receipt generation",
             "Audit trails and error notification logging",
           ],
         },
@@ -670,7 +670,7 @@ export const translations: Record<Language, TranslationContent> = {
           deliverables: [
             "Integraciones de API personalizadas y webhooks",
             "Tuberías de sincronización de datos programadas",
-            "Generación automatizada de PDF, Excel y comprobantes tributarios",
+            "Generación automatizada de PDF, Excel y comprobantes de venta",
             "Trazabilidad de auditoría y notificación de errores",
           ],
         },

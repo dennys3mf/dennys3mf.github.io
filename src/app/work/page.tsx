@@ -44,7 +44,7 @@ export default function WorkPage() {
     { key: "fintech", label: t.workPage.filterFintech },
     { key: "cloud-enterprise", label: t.workPage.filterCloud },
     { key: "mobile-iot", label: t.workPage.filterMobile },
-  ];
+  ].filter((option) => option.key === "all" || PROJECTS.some((p) => p.category === option.key));
 
   const filteredProjects =
     activeFilter === "all"

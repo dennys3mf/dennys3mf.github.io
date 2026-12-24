@@ -28,18 +28,6 @@ const work = [
     es: "Plataforma de orientación sobre trámites públicos en Perú, con un asistente de IA (RAG) que responde a partir de un catálogo de unos 3.033 trámites oficiales.",
     en: "A guidance platform for public procedures in Peru, with an AI assistant (RAG) that answers from a catalog of about 3,033 official procedures.",
   },
-  {
-    slug: "billing-engine",
-    name: "Billing Engine",
-    es: "Motor de facturación electrónica y cobros recurrentes, con emisión y validación de comprobantes SUNAT y conciliación automática.",
-    en: "An electronic invoicing and recurring payments engine, with SUNAT invoice validation and automatic reconciliation.",
-  },
-  {
-    slug: "fiscalizacion-joya",
-    name: "Fiscalización Joya",
-    es: "Aplicación para inspectores municipales. Permite registrar actas, fotografías, firmas digitales y ubicación, incluso sin conexión.",
-    en: "An app for municipal field inspectors to capture records, photos, digital signatures, and locations, even offline.",
-  },
 ];
 
 export default function Home() {
