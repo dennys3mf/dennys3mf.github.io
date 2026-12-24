@@ -120,7 +120,7 @@ const jsonLd = {
       ],
       sameAs: [
         "https://github.com/dennys3mf",
-        "https://www.linkedin.com/in/dennys-gabriel-marquez-flores",
+        "https://www.linkedin.com/in/dennys-marquez/",
         "https://ahorratiempo.pe",
       ],
     },

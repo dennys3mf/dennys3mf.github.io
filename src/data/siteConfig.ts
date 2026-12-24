@@ -5,7 +5,7 @@ export const siteConfig = {
   location: "Peru",
   email: "dennys.marquez.dev@gmail.com",
   github: "https://github.com/dennys3mf",
-  linkedin: "https://www.linkedin.com/in/dennys-gabriel-marquez-flores",
+  linkedin: "https://www.linkedin.com/in/dennys-marquez/",
   resumeUrl: "/documents/CV-Dennys-Gabriel-Marquez-Flores.pdf",
   url: "https://dennys3mf.github.io",
   logoUrl: "/images/logo.png",
