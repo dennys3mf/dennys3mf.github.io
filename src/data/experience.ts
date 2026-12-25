@@ -25,6 +25,7 @@ export interface EducationItem {
 export interface ExperienceData {
   summary: { en: string; es: string };
   cvUrl: string;
+  cvUrlEn: string;
   skillGroups: SkillGroup[];
   career: CareerItem[];
   education: EducationItem[];
@@ -40,6 +41,7 @@ export const EXPERIENCE_DATA: ExperienceData = {
     es: "Desarrollador Full Stack de Arequipa, Perú, con experiencia freelance desde 2022 y usando React desde 2023, junto con TypeScript, Node.js, Python y Django. He desarrollado sistemas POS, inventarios, ventas y seguimiento posventa, y diseñé y puse en producción AhorraTiempo, una plataforma de servicios públicos con un asistente RAG híbrido.",
   },
   cvUrl: "/documents/CV-Dennys-Gabriel-Marquez-Flores.pdf",
+  cvUrlEn: "/documents/CV-Dennys-Gabriel-Marquez-Flores-EN.pdf",
   skillGroups: [
     {
       category: { en: "Frontend", es: "Frontend" },

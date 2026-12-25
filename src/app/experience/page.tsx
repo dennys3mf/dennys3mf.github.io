@@ -27,7 +27,7 @@ export default function ExperiencePage() {
         {/* Quick Action CTAs for Recruiters */}
         <div className={styles.actionsBar}>
           <a
-            href={EXPERIENCE_DATA.cvUrl}
+            href={language === "es" ? EXPERIENCE_DATA.cvUrl : EXPERIENCE_DATA.cvUrlEn}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.downloadCvBtn}

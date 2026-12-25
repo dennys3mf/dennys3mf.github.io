@@ -49,7 +49,7 @@ export default function EditorialFooter({ className = "" }: EditorialFooterProps
           </a>
           <span className={styles.separator}>·</span>
           <a
-            href={siteConfig.resumeUrl}
+            href={isEs ? siteConfig.resumeUrl : siteConfig.resumeUrlEn}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.link}

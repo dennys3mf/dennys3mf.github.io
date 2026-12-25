@@ -7,6 +7,7 @@ export const siteConfig = {
   github: "https://github.com/dennys3mf",
   linkedin: "https://www.linkedin.com/in/dennys-marquez/",
   resumeUrl: "/documents/CV-Dennys-Gabriel-Marquez-Flores.pdf",
+  resumeUrlEn: "/documents/CV-Dennys-Gabriel-Marquez-Flores-EN.pdf",
   url: "https://dennys3mf.github.io",
   logoUrl: "/images/logo.png",
   ogImage: "/images/og-cover.png",

@@ -78,7 +78,7 @@ export default function Home() {
           <div className={styles.socials} aria-label={isEs ? "Enlaces de contacto" : "Contact links"}>
             <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a><span aria-hidden="true">·</span>
             <a href={siteConfig.github} target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">·</span>
-            <a href={siteConfig.resumeUrl} target="_blank" rel="noopener noreferrer">CV</a><span aria-hidden="true">·</span>
+            <a href={isEs ? siteConfig.resumeUrl : siteConfig.resumeUrlEn} target="_blank" rel="noopener noreferrer">CV</a><span aria-hidden="true">·</span>
             <a href={`mailto:${siteConfig.email}`}>Email</a>
           </div>
           <nav className={styles.directory} aria-label={isEs ? "Más sobre Dennys" : "More about Dennys"}>
